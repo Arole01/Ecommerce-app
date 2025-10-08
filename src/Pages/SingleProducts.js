@@ -15,7 +15,7 @@ export const SingleProduct = () => {
         const fetchProduct = async()=>{
             try {
                 setLoading(true)
-                const response= await axios.get(`${BASE_URL}/products/getAllProducts`);
+                const response= await axios.get(`${BASE_URL} GET /products/getProductsByCategory/${categoryName}`);
     setProduct(response.data)
 
     if (!response.data.category || !response.data.category.name){
