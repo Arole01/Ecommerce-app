@@ -8,7 +8,7 @@ const App = () => {
 
     <BrowserRouter>
         <Routes>
-                  <Route path="/:id" element={<SingleProduct/>}/>
+                  <Route path="/product/:id" element={<SingleProduct/>}/>
         </Routes>
     </BrowserRouter>
   )
