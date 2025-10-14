@@ -15,7 +15,7 @@ export const SingleProduct = () => {
         const fetchProduct = async()=>{
             try {
                 setLoading(true)
-                const response= await axios.get(`${BASE_URL}/api/products/getProductsById/${id}`);
+                const response= await axios.get(`${BASE_URL}/getAllProducts`);
     setProduct(response.data)
 
     if (!response.data.category || !response.data.category.name){
@@ -26,7 +26,7 @@ export const SingleProduct = () => {
     }
 
     const categoryName = response.data.category.name
-    const categoryResponse = await axios.get(`${BASE_URL}/products/getProductsByCategory/${categoryName}`);
+    const categoryResponse = await axios.get(`${BASE_URL}/getAllProducts`);
 
     const filter = categoryResponse.data.filter((item)=>item._id !== response.data._id)
 
